@@ -10,7 +10,7 @@ from typing import Any
 
 TOKENS_PER_MILLION = Decimal("1000000")
 BATCH_PRICE_FACTOR = Decimal("0.5")
-PRICING_REFERENCE_DATE = "2026-12-16"
+PRICING_REFERENCE_DATE = "2026-12-19"
 PRICING_SOURCES = {
     model: f"https://developers.openai.com/api/docs/models/{model}"
     for model in (
@@ -41,14 +41,14 @@ MODEL_PRICES: dict[str, TokenPrices] = {
         output=Decimal("30.00"),
     ),
     "gpt-5.6-terra": TokenPrices(
-        input=Decimal("2.50"),
-        cached_input=Decimal("0.25"),
-        output=Decimal("15.00"),
+        input=Decimal("2.00"),
+        cached_input=Decimal("0.20"),
+        output=Decimal("12.00"),
     ),
     "gpt-5.6-luna": TokenPrices(
-        input=Decimal("1.00"),
-        cached_input=Decimal("0.10"),
-        output=Decimal("6.00"),
+        input=Decimal("0.20"),
+        cached_input=Decimal("0.02"),
+        output=Decimal("1.20"),
     ),
     "gpt-6.2-sol": TokenPrices(
         input=Decimal("2.00"),
